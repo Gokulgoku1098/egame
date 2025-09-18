@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Games</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-light shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">EGAMES</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Trending Games</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="bg-dark text-light text-center py-5">
+    <h1>Welcome to E-Games</h1>
+    <p>Discover and play the best games online</p>
+  </div>
+
+  <!-- Top Games -->
+  <h1 class="d-flex justify-content-center my-4">Top Games</h1>
+
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 shadow">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Forza_Horizon_5_cover_art.jpg/250px-Forza_Horizon_5_cover_art.jpg"
+            class="card-img-top" alt="Forza Horizon 5">
+          <div class="card-body">
+            <h5 class="card-title">Forza Horizon 5</h5>
+            <p class="card-text">Race across stunning landscapes in this open-world driving game.</p>
+            <a href="#" class="btn btn-primary">Play Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 shadow">
+          <img
+            src="https://image.api.playstation.com/vulcan/ap/rnd/202307/2708/28833b618429cfe5f65d24ea11933ae62e3308ea7d2015be.png"
+            class="card-img-top" alt="Spider-Man 2">
+          <div class="card-body">
+            <h5 class="card-title">Spider-Man 2</h5>
+            <p class="card-text">Swing through the city with enhanced combat and dual Spider-Men.</p>
+            <a href="#" class="btn btn-primary">Play Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 shadow">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Call_of_Duty_Infinite_Warfare_cover.jpg/250px-Call_of_Duty_Infinite_Warfare_cover.jpg"
+            class="card-img-top" alt="Call of Duty">
+          <div class="card-body">
+            <h5 class="card-title">Call of Duty</h5>
+            <p class="card-text">First-person shooter with futuristic combat and multiplayer action.</p>
+            <a href="#" class="btn btn-primary">Play Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 shadow">
+          <img src="https://upload.wikimedia.org/wikipedia/en/a/a7/Red_Dead_Redemption.jpg" class="card-img-top"
+            alt="Red Dead Redemption">
+          <div class="card-body">
+            <h5 class="card-title">Red Dead Redemption</h5>
+            <p class="card-text">Epic western adventure in a vast open world full of stories.</p>
+            <a href="#" class="btn btn-primary">Play Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Login Section -->
+  <div class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card shadow">
+          <div class="card-body">
+            <h3 class="card-title text-center mb-4">Login</h3>
+
+            <!-- Message will appear here -->
+            <div id="message" class="alert d-none"></div>
+
+            <form id="loginForm">
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter email" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" placeholder="Password" required>
+              </div>
+
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary">Login</button>
+              </div>
+            </form>
+
+            <p class="text-center mt-3">
+              Don't have an account? <a href="#">Register here</a>
+            </p>
+
+            <div class="text-center">
+              <button type="button" onclick="window.location.href='egamesad.html'" class="btn btn-secondary">
+                Admin
+              </button>
+              <p class="mt-2 small text-muted">Note: If you want to add data click admin but don’t add unwanted
+                details</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS logic for login -->
+  <script>
+    // Set predefined user in localStorage (for demo)
+    localStorage.setItem('user', JSON.stringify({
+      email: 'test@example.com',
+      password: 'password123',
+      username: 'John Doe'
+    }));
+
+    document.getElementById('loginForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const emailInput = document.getElementById('email').value.trim();
+      const passwordInput = document.getElementById('password').value.trim();
+      const messageDiv = document.getElementById('message');
+
+      const storedUser = JSON.parse(localStorage.getItem('user'));
+
+      if (storedUser) {
+        if (emailInput === storedUser.email && passwordInput === storedUser.password) {
+          messageDiv.className = 'alert alert-success';
+          messageDiv.textContent = `Welcome, ${storedUser.username}! Logging you in...`;
+
+          // Redirect after success
+          setTimeout(() => {
+            window.location.href = 'egames.html';
+          }, 1500);
+        } else {
+          messageDiv.className = 'alert alert-danger';
+          messageDiv.textContent = 'Username or Password is incorrect!';
+        }
+      } else {
+        messageDiv.className = 'alert alert-danger';
+        messageDiv.textContent = 'No user found. Please register first.';
+      }
+    });
+  </script>
+
+</body>
+
+</html>
